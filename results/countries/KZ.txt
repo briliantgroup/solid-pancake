@@ -3,4 +3,8 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?sni=usr-6b09ce88-api-v3.alcors.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🇰🇿 Kazakhstan | Fiber Grid 1
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp&headerType=none&path=%2F#🇰🇿 Kazakhstan | Fiber Grid 1
+vless://1bc29b34-0a7d-4252-97bb-1cc3514e7d42@31.43.179.0:443?encryption=none&type=ws&security=tls&sni=worker3.xomoh98816.workers.dev&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2FLF5LdoZelHLG07nl&host=worker3.xomoh98816.workers.dev#🇰🇿 Kazakhstan | "Betting company PM Bet" LLC 1
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.189:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 2
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.173:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 3
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.181:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 4
