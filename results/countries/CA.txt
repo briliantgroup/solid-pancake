@@ -5,4 +5,7 @@
 #profile-web-page-url: https://github.com/
 vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.150.43:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=none#🇨🇦 Canada | CF 1
 vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.229.129:2052?path=%2Frain1226&security=&encryption=none&host=eu02.123450908.xyz&type=ws#🇨🇦 Canada | CF 2
-vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.27.97.42:8443?&security=tls&fp=chrome&sni=free.sahanwickramasinghe.com&type=ws&headerType=none&host=free.sahanwickramasinghe.com&path=%2F#🇨🇦 Canada | CF 3
+vless://cc05513b-39fb-2d7c-4adb-9235906eedb8@172.67.153.64:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#🇨🇦 Canada | CF 3
+vless://cc05513b-39fb-2d7c-4adb-9235906eedb8@104.19.214.18:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#🇨🇦 Canada | CF 4
+vless://2e305ebe-f6e6-4689-b32f-cd04ab5ff541@188.114.96.9:443?path=/vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV#🇨🇦 Canada | CF 5
+vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#🇨🇦 Canada | CF 6
