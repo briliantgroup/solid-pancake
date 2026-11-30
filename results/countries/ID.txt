@@ -3,5 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=chrome&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=/#🇮🇩 Indonesia | RIPE-GOERNET 1
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@110.232.84.214:443?type=ws&headerType=none&security=tls&encryption=none&sni=id1vpn.jagoanip.my.id&fp=firefox&path=%2Fvless#🇮🇩 Indonesia | Nusanet Lmpg 1
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?&security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=firefox&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=%2F#🇮🇩 Indonesia | RIPE-GOERNET 1

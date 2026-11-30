@@ -4,5 +4,5 @@
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#🇮🇳 India | Linode 1
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#🇮🇳 India | Contabo 1
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#🇮🇳 India | Contabo 2
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&security=none&sni=13.140.56.100&fp=chrome&type=ws&host=13.140.56.100&path=%2Fvless#🇮🇳 India | Contabo 1
+vmess://eyJ2IjoiMiIsInBzIjoiLvCWpZQg3YEgy5bWtPCfm7jgvITLlsKwLiB8IFtCTF0iLCJhZGQiOiIxNTIuNjcuOC4yMDUiLCJwb3J0IjoiODAiLCJpZCI6IjlkYjRjNzA4LWFlZjgtNDM1OS04MjFiLTM4ZTQ3OTkwYmUwZCIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IvCfh67wn4ezaW4tMTUyLjY3LjguMjA1LTAyMDAgfCAwLjBtYiIsInBhdGgiOiIvIiwidGxzIjoiIiwic2N5IjoiYXV0byIsInNuaSI6IvCfh67wn4ezaW4tMTUyLjY3LjguMjA1LTAyMDAgfCAwLjBtYiIsImFscG4iOiIiLCJmcCI6IiJ9#🇮🇳 India | Oracle Cloud Infrastructure ... 1
