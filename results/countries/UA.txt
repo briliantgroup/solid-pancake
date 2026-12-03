@@ -4,4 +4,5 @@
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
 vless://0b7337bf-dcff-432b-9ec6-b4fb6d22fc92@45.135.235.255:443?encryption=none&type=ws&security=tls&sni=worker3.fivon81984.workers.dev&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2FNxEvrDKOG7eWhZ20%3Fed%3D2560&host=worker3.fivon81984.workers.dev#🇺🇦 Ukraine | Sipcom Ltd. 1
-vless://68a0181c-8264-4e10-bccc-a4771036ad44@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.fonep7558.workers.dev&path=/FVY1GD1e5FxKmN08&security=tls&sni=worker3.fonep7558.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 2
+vless://4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b@45.135.235.255:443?encryption=none&fp=chrome&host=worker3.paneger955.workers.dev&path=/&security=tls&sni=worker3.paneger955.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 2
+vless://68a0181c-8264-4e10-bccc-a4771036ad44@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.fonep7558.workers.dev&path=/FVY1GD1e5FxKmN08&security=tls&sni=worker3.fonep7558.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 3
