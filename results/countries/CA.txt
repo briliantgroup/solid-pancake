@@ -3,26 +3,12 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:443?&security=tls&fp=chrome&sni=v2n6.11676767.xyz&type=ws&headerType=none&host=v2n6.11676767.xyz&path=%2Franking%2Fhtm#🇨🇦 Canada | CF 1
-vless://b919e303-fc61-490b-932e-0db7ced5f4d4@162.159.135.234:443?type=ws&path=%2Fws&host=argo-n507-p20000.carolyn123.com&security=tls&sni=argo-n507-p20000.carolyn123.com&allowInsecure=0&insecure=0#🇨🇦 Canada | CF 2
-vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJbT3BlblJheV0g8J+HqPCfh6ZDQS0xOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJsZWFybi5oZWFsdGhjYXJlam9ic2h1YmVuaGFuY2VtZWRpY2FscHJvZmVzc2lvbmFsc2tpbGxzdG9kYXkuY29tIiwidGxzIjoiIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9#🇨🇦 Canada | GLOBALTELEHOST Corp 1
-vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJbT3BlblJheV0g8J+HqPCfh6ZDQS00MCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#🇨🇦 Canada | Palmira Hosting LLC 1
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#🇨🇦 Canada | OVH 1
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Canada | OVH 2
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#🇨🇦 Canada | OVH 3
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#🇨🇦 Canada | Shorefront Media Inc 1
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#🇨🇦 Canada | OVH 4
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZWw3dnhjbzZlNzQyazl5@15.235.121.109:8080#🇨🇦 Canada | OVH 5
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#🇨🇦 Canada | OVH 6
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@137.184.174.93:8080#🇨🇦 Canada | DO 1
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@138.197.141.58:8080#🇨🇦 Canada | DO 2
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.95.183:443#🇨🇦 Canada | DataCamp Limited 1
-vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?encryption=none&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp&fp=ios#🇨🇦 Canada | OVH 7
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.197:443?security=tls&encryption=none&insecure=0&host=kuruish.org&headerType=none&type=tcp&allowInsecure=0&sni=kuruish.org#🇨🇦 Canada | GTHost 1
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#🇨🇦 Canada | GTHost 1
 vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk&security=reality&sid=f98843107912e782&sni=www.cloudflare.com&type=raw#🇨🇦 Canada | Regxa Company for Informatio... 1
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@184.107.106.77:8388#🇨🇦 Canada | Shorefront Media Inc 2
-ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#🇨🇦 Canada | OVH 8
-vless://0e0582c8-4a9a-48eb-b877-b463a6ec38f1@162.159.135.234:443?type=ws&path=%2Fvl-0e0582c8&host=realistic-artist-settled-ladder.trycloudflare.com&security=tls&sni=realistic-artist-settled-ladder.trycloudflare.com&allowInsecure=0#🇨🇦 Canada | CF 3
-ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#🇨🇦 Canada | OVH 9
-ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.200.165:5000#🇨🇦 Canada | OVH 10
-vless://0e0582c8-4a9a-48eb-b877-b463a6ec38f1@saas.sin.fan:443?encryption=none&security=tls&sni=realistic-artist-settled-ladder.trycloudflare.com&type=ws&host=realistic-artist-settled-ladder.trycloudflare.com&path=%2Fvl-0e0582c8&allowInsecure=0&insecure=0#🇨🇦 Canada | CF 4
+ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#🇨🇦 Canada | OVH 1
+ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#🇨🇦 Canada | OVH 2
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@184.107.106.77:8388#🇨🇦 Canada | Shorefront Media Inc 1
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#🇨🇦 Canada | OVH 3
+ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.64.198:8119#🇨🇦 Canada | OVH 4
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@138.197.141.58:8080#🇨🇦 Canada | DO 1
+ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#🇨🇦 Canada | OVH 5
