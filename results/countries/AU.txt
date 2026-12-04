@@ -3,4 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#🇦🇺 Australia | GCL 1
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇦🇺 Australia | CDN 1
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f3bca5t.se5.hopnode.icu:443?type=tcp&security=reality&sni=f3bca5t.se5.hopnode.icu&fp=firefox&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&sid=7a1d77c38b46e553&spx=%2F&encryption=none#🇦🇺 Australia | CDN 2
