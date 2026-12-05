@@ -1,0 +1,11 @@
+#profile-update-interval: 3
+#profile-title: encode:Qm9iaVZQTiDwn4eo8J+HpiBDYW5hZGE=
+#subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
+#support-url: https://github.com/
+#profile-web-page-url: https://github.com/
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@188.114.97.3:2052?alpn=http%2F1.1&cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&ech=cloudflare-ech.com+udp%3A%2F%2F1.1.1.1&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=unsafe&host=eu02.123450908.xyz&packetEncoding=xudp&path=%2Frain1226&security=none&sni=eu02.123450908.xyz&type=ws#🇨🇦 Canada | CF 1
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@162.159.140.245:2052?fp=unsafe&host=eu02.123450908.xyz&path=%2Frain1226&security=none&type=ws#🇨🇦 Canada | CF 2
+vless://172db2f1-9180-4e5b-b1f5-0dfd0a05d496@adheres-scruple.quick-cdn.net:443?alpn=http%2F1.1&fp=chrome&host=adheres-scruple.quick-cdn.net&path=%2Fws&security=tls&sni=adheres-scruple.quick-cdn.net&type=ws#🇨🇦 Canada | Fastly, Inc. 1
+vless://6f46fe49-9692-4e74-bfd0-5515fc677963@bounded-crammed.video-streams.org:443?alpn=http%2F1.1&fp=chrome&host=bounded-crammed.video-streams.org&path=%2Fws&security=tls&sni=bounded-crammed.video-streams.org&type=ws#🇨🇦 Canada | Fastly, Inc. 2
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#🇨🇦 Canada | Shorefront Media Inc 1
+ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#🇨🇦 Canada | OVH 1
