@@ -4,27 +4,13 @@
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#🇷🇺 Russia | .masterhost 1
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp&fp=edge#🇷🇺 Russia | Sesameware FZ-LLC 1
-vless://00000000-0000-0001-0000-000000000000@176.114.83.149:443?encryption=none&security=tls&sni=ybozcecwygfzwnshos.fcloudservices.site&fp=firefox&packetEncoding=xudp#🇷🇺 Russia | Selectel 1
-vless://00000000-0000-0001-0000-000000000000@176.114.83.145:443?encryption=none&security=tls&sni=pahocvqbxnqezrxqgy.fcloudservices.site&fp=firefox&packetEncoding=xudp#🇷🇺 Russia | Selectel 2
-vless://00000000-0000-0001-0000-000000000000@176.114.83.150:443?encryption=none&security=tls&sni=hmtbcefmiocemainqk.fcloudservices.site&fp=firefox&packetEncoding=xudp#🇷🇺 Russia | Selectel 3
+vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@37.235.217.114:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#🇷🇺 Russia | Sesameware FZ-LLC 1
+vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?fp=firefox&path=%2F&security=tls&sni=wccfu-ru-79dc.my-fade.cloud&type=tcp#🇷🇺 Russia | Delta Ltd 1
+vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=szqbx-ru-77dc.my-fade.cloud#🇷🇺 Russia | Delta Ltd 2
 vless://00000000-0000-0001-0000-000000000000@176.108.253.141:443?encryption=none&security=tls&sni=ouvlfjgijrshkcinmb.fcloudservices.site&fp=firefox&packetEncoding=xudp#🇷🇺 Russia | Cloud.ru 1
-vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@212.233.90.78:443?flow=xtls-rprx-vision&headerType=none&host=birch-ledger.justext.space&path=%2F&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&security=reality&sid=2c6df23e&sni=birch-ledger.justext.space&type=tcp&fp=random#🇷🇺 Russia | VK Tech Kazakhstan LLP 1
-vless://00000000-0000-0001-0000-000000000000@176.114.83.147:443?encryption=none&security=tls&sni=okaqyrrjjtgvihuows.fcloudservices.site&fp=firefox&packetEncoding=xudp#🇷🇺 Russia | Selectel 4
-vless://4a6001ed-9a73-4d1d-8f1a-b62ee7c7b625@138.16.240.59:12443?flow=xtls-rprx-vision&security=tls&sni=cdn-glavslush.herumhas.shop&alpn=h2%2Chttp%2F1.1&fp=qq#🇷🇺 Russia | VK Cloud Solutions 1
-vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?encryption=none&security=reality&sni=make-academy.ru&fp=firefox&pbk=oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs&sid=11fabcaec9235f38&packetEncoding=xudp#🇷🇺 Russia | POWER-SERVERS-ROLE-ORG 1
-trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#🇷🇺 Russia | Beget LLC 1
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553/?type=tcp&encryption=none&flow=&sni=www.samsung.com&fp=chrome&security=reality&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095&packetEncoding=xudp#🇷🇺 Russia | Yandex.Cloud LLC 1
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8559?security=reality&sni=www.apache.org&fp=firefox&pbk=Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q&sid=56744993#🇷🇺 Russia | Yandex.Cloud LLC 2
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63&encryption=none&type=tcp#🇷🇺 Russia | Yandex.Cloud LLC 3
-vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ads.x5.ru&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&fp=chrome#🇷🇺 Russia | TimeWeb 1
-hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#🇷🇺 Russia | Selectel 5
-hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@185.193.90.31:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#🇷🇺 Russia | Selectel 6
-trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#🇷🇺 Russia | Beget LLC 2
-trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&sni=159.194.246.98&alpn=h2&fp=ios&type=tcp#🇷🇺 Russia | Beget LLC 3
-trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#🇷🇺 Russia | Beget LLC 4
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@45.88.161.6:443?encryption=none&security=reality&sni=e60764t.pl2.safetunn.shop&fp=firefox&pbk=PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU&sid=e28362d4f89cc20d&packetEncoding=xudp#🇷🇺 Russia | NetCrafters OU 1
-trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#🇷🇺 Russia | Beget LLC 5
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8563?security=reality&sni=www.lg.com&fp=firefox&pbk=BedNqqwPOEksE1OsE-YSEzHILT7F21f2v2xXRO-Txk8&sid=e4eb6096#🇷🇺 Russia | Yandex.Cloud LLC 4
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8566?security=reality&sni=www.siemens.com&fp=firefox&pbk=5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ&sid=d53141e2#🇷🇺 Russia | Yandex.Cloud LLC 5
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8551?security=reality&sni=www.nvidia.com&fp=firefox&pbk=NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A&sid=b584f888#🇷🇺 Russia | Yandex.Cloud LLC 6
+vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?encryption=none&security=tls&sni=aszbk-ru-78dc.my-fade.cloud&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#🇷🇺 Russia | Delta Ltd 3
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?&security=tls&fp=edge&alpn=http%2F1.1&sni=baza221.wba-pn.ru&type=ws&headerType=none&path=%2F#🇷🇺 Russia | TimeWeb 1
+vless://7dff1be7-b930-0001-a8ad-dc7850168215@136.148.83.69:443?security=tls&amp;encryption=none&amp;insecure=0&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=szqbx-ru-77dc.my-fade.cloud#🇷🇺 Russia | Delta Ltd 4
+vless://00000000-0000-0001-0000-000000000000@176.114.83.145:443?encryption=none&security=tls&sni=pahocvqbxnqezrxqgy.fcloudservices.site&type=tcp&headerType=none#🇷🇺 Russia | Selectel 1
+vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp&fp=ios#🇷🇺 Russia | TimeWeb 2
+vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443/?type=grpc&encryption=none&flow=&serviceName=grpc&sni=www.redhat.com&fp=firefox&security=reality&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&sid=aff2c9d6&packetEncoding=xudp#🇷🇺 Russia | Global Internet Solutions LL... 1
