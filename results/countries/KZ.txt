@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?flow=xtls-rprx-vision-udp443&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge#🇰🇿 Kazakhstan | Fiber Grid 1
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | Fiber Grid 2
-vless://09cebed6-106d-49a9-8bbf-a27e0fcebd56@95.57.50.234:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz-cdn.cdcult.ru&type=tcp#🇰🇿 Kazakhstan | Megaline Karaganda 1
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.87.138.206:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&sni=kz4.nfnpx.online&encryption=none#🇰🇿 Kazakhstan | TW Cloud 1
+vless://c07a5829-7555-48ac-a08a-0799332b32e1@31.43.179.0:443?fp=firefox&host=worker3.kexaxik407.workers.dev&path=%2F6q9UJmS2CckAEFb1&security=tls&sni=worker3.kexaxik407.workers.dev&type=ws#🇰🇿 Kazakhstan | "Betting company PM Bet" LLC 1
+vless://1bc29b34-0a7d-4252-97bb-1cc3514e7d42@31.43.179.0:443?&security=tls&fp=chrome&sni=worker3.xomoh98816.workers.dev&type=ws&headerType=none&host=worker3.xomoh98816.workers.dev&path=%2FLF5LdoZelHLG07nl#🇰🇿 Kazakhstan | "Betting company PM Bet" LLC 2
+vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@31.43.179.0:443?fp=firefox&host=worker2.peramip455.workers.dev&path=%2F6q9UJmS2CckAEFb1&security=tls&sni=worker2.peramip455.workers.dev&type=ws#🇰🇿 Kazakhstan | "Betting company PM Bet" LLC 3
