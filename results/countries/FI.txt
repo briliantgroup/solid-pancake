@@ -3,14 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#🇫🇮 Finland | NetCrafters OU 1
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?type=ws&host=45.144.234.157&path=/vless#🇫🇮 Finland | Baykov Ilya Sergeevich 1
-vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@144.31.119.115:4443?security=reality&encryption=none&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=bobaibiba.site&sid=b6e0c5d0f2d5f45d#🇫🇮 Finland | Senko Digital LLC 1
-vless://45e66283-51ea-4184-8104-bef27b73b989@196.245.217.74:443?flow=xtls-rprx-vision&security=reality&sni=714058t.ee4.hopnode.icu&fp=firefox&pbk=HiXXJWUYioMARBcpnIDqPAUwpKJOYYno3u6Wc9lUsVc&sid=bfcc65e82d079dd3#🇫🇮 Finland | CDN 1
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.138:25353?security=reality&sni=storage-finland.peregrine-sub.net&fp=firefox&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇫🇮 Finland | CDN 2
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.164:25353?security=reality&sni=storage-finland.peregrine-sub.net&fp=firefox&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇫🇮 Finland | CDN 3
-trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?allowInsecure=0&sni=5.222.50.86&alpn=http/1.1&type=ws&path=/connect/c793b4d749868ce5ebc23da06570f20e#🇫🇮 Finland | Cloud Hel1 1
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#🇫🇮 Finland | Hetzner 1
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:2096?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=CrbrmnQIxwg3zNLzvT6D1osJg9Q_wDCYSFWtRL4GbS0&sid=34c1b24258bd35f4&sni=fi-sn.shelter-vpn.site#🇫🇮 Finland | SENKO-DIGITAL 1
-vless://f83188ee-b78d-4a79-8345-692832b9dfc9@164.5.225.126:443?security=reality&sni=035677g.es10.hopnode.icu&fp=firefox&pbk=oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU&sid=a682bd9b1dc20feb&type=grpc&serviceName=fd7b2ebfdde7&mode=gun#🇫🇮 Finland | Atomidata Oy 1
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?flow=xtls-rprx-vision&security=reality&sni=fi-sn.shelter-vpn.site&fp=firefox&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#🇫🇮 Finland | SENKO-DIGITAL 2
+vless://4d8c4a3b-eb7a-139b-b0a6-18597bca5c11@85.192.48.101:443?flow=xtls-rprx-vision&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&security=reality&sid=c47eebaddf019503&sni=fin1.nfnpx.online&type=tcp#🇫🇮 Finland | H2nexus LTD 1
