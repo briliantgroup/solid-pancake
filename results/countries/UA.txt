@@ -3,10 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://a299e0aa-1613-476b-b488-8ee8337d9ae1@45.135.235.255:443?fp=firefox&host=worker3.voxili9688.workers.dev&path=%2FHGCmKaXbRNqpZqMv&security=tls&sni=worker3.voxili9688.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 1
-vless://0b7337bf-dcff-432b-9ec6-b4fb6d22fc92@45.135.235.255:443?fp=ios&host=worker3.fivon81984.workers.dev&path=%2F&security=tls&sni=worker3.fivon81984.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 2
-vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.coxiy35895.workers.dev&path=%2FNxEvrDKOG7eWhZ20&security=tls&sni=worker3.coxiy35895.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 3
-vless://4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b@45.135.235.255:443?host=worker3.paneger955.workers.dev&path=%2Ffp%3Dfirefox&security=tls&sni=worker3.paneger955.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 4
-vless://d4079b66-b186-4725-b399-97a2ca46ed8f@45.135.235.255:443?fp=firefox&host=worker3.vefibe8662.workers.dev&path=%2FHGCmKaXbRNqpZqMv&security=tls&sni=worker3.vefibe8662.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 5
-vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@45.135.235.255:443?&security=tls&fp=chrome&sni=worker3.hefil40378.workers.dev&type=ws&headerType=none&host=worker3.hefil40378.workers.dev&path=%2FFVY1GD1e5FxKmN08#🇺🇦 Ukraine | Sipcom Ltd. 6
-vless://a3942a63-819f-4a68-bbbd-ffccedb0abd9@45.135.235.255:443?fp=firefox&host=worker3.wimat94374.workers.dev&path=%2FNxEvrDKOG7eWhZ20%3Fed%3D2560&security=tls&sni=worker3.wimat94374.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 7
+vless://4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b@45.135.235.255:443?encryption=none&fp=chrome&host=worker3.paneger955.workers.dev&path=/&security=tls&sni=worker3.paneger955.workers.dev&type=ws#🇺🇦 Ukraine | Sipcom Ltd. 1
