@@ -3,5 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?&security=reality&flow=xtls-rprx-vision&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&fp=chrome&sni=storage-finland.peregrine-sub.net&type=tcp&headerType=none&host=storage-finland.peregrine-sub.net&path=%2F#🇪🇪 Estonia | H1cloud LTD 1
-vless://bb64b41e-e4f8-4ebd-a83d-310fb5543068@6ae0866f.fi23.hopnode.icu:443?security=reality&pbk=DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc&sid=235fd2228a7b1a19&fp=firefox&sni=6ae0866f.fi23.hopnode.icu&type=tcp&headerType=none&host=6ae0866f.fi23.hopnode.icu&path=%2F&encryption=none#🇪🇪 Estonia | H1cloud LTD 2
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@89.150.40.253:443?security=reality&sni=c2a3fcg.de27.hopnode.icu&fp=firefox&pbk=l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s&sid=54a479e84023e8c0&type=grpc&serviceName=7b9452553f64&packetEncoding=xudp&encryption=none#🇪🇪 Estonia | HZ Hosting Ltd 1
