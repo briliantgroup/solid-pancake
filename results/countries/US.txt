@@ -3,23 +3,15 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.229.129:2052?&type=ws&headerType=none&host=eu02.123450908.xyz&path=/rain1226#🇺🇸 United States | CF 1
-vless://11824b2a-c1e7-4565-b68f-e2f5e30a55ae@104.21.50.10:443?path=%2F&security=tls&encryption=none&insecure=0&host=cdn.torova.site&type=ws&allowInsecure=0&sni=cdn.torova.site#🇺🇸 United States | CF 2
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇺🇸 United States | Ipxo LLC 1
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.157.48:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=%2F&host=site.check-looks.space#🇺🇸 United States | CF 3
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.3.81:2083?type=ws&security=tls&sni=site.check-looks.space&fp=chrome&host=site.check-looks.space#🇺🇸 United States | CF 4
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=%2F&host=site.check-looks.space#🇺🇸 United States | CF 5
-vless://55bd4521-3f45-4749-9855-6f37d0140984@84.75.64.213:443?security=reality&sni=c624e4g.de22.hopnode.icu&fp=firefox&pbk=qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg&sid=c65dcdc7948e0259&type=grpc&serviceName=475640fa45ba&packetEncoding=xudp&encryption=none#🇺🇸 United States | VERIZON 1
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=firefox#🇺🇸 United States | CF 6
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.234:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#🇺🇸 United States | CF 7
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.48:443?&security=tls&fp=unsafe&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#🇺🇸 United States | CF 8
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?fp=firefox&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#🇺🇸 United States | CF 9
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.135:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#🇺🇸 United States | CF 10
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.164.155:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#🇺🇸 United States | CF 11
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#🇺🇸 United States | CF 12
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.84:443?&security=tls&fp=unsafe&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#🇺🇸 United States | CF 13
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.27.46.35:443?fp=android&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#🇺🇸 United States | CF 14
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.111.102:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome&encryption=none#🇺🇸 United States | CF 15
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@188.114.99.137:2053?type=ws&packetEncoding=none&security=tls&sni=burstwe.net&alpn=http%252F1.1&path=%252Fapi%252Fv2%252Fevents&host=burstwe.net#🇺🇸 United States | CF 1
+vless://be5fa620-fe55-4e34-87fb-c6b50c0b90c9@154.197.64.252:443?encryption=none&fp=chrome&host=worker3.fosexej7666.workers.dev&path=/LOGZPldfDGZEtuMh&security=tls&sni=worker3.fosexej7666.workers.dev&type=ws#🇺🇸 United States | Magenta Favorita Unipessoal ... 1
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@84.75.64.151:443?security=reality&sni=c3c488t.de27.hopnode.icu&fp=chrome&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&type=tcp&packetEncoding=xudp&encryption=none#🇺🇸 United States | VERIZON 1
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7gg5py65Zy65o6o6I2QOmRhZmVpLmRlIOe+juWbvSA4OV9JUFY0IiwiYWRkIjoiMTg4LjExNC45OS4xMzciLCJwb3J0IjoiNDQzIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsImhvc3QiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJmcCI6ImNocm9tZSJ9#🇺🇸 United States | CF 2
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.234:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#🇺🇸 United States | CF 3
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=android#🇺🇸 United States | CF 4
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.18.42.98:443?security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=android#🇺🇸 United States | CF 5
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@141.193.213.20:8443?&security=tls&fp=chrome&sni=speed.dulacloud.store&type=ws&headerType=none&host=speed.dulacloud.store&path=%2Fdula#🇺🇸 United States | WPEngine, Inc. 1
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&path=%252Fworryfree&host=sg-vless-ws.bypass.id#🇺🇸 United States | CF 16
-vless://7967bf59-57e3-4cde-9898-527b0fe60022@89.116.161.7:8443?security=tls&type=ws&path=/dula?Telegram-WangCai2&host=speed.dulacloud.store&ed=2560&packetEncoding=xudp&sni=speed.dulacloud.store&fp=chrome&encryption=none#🇺🇸 United States | SC "Lithuanian Radio and TV ... 1
+vless://63752397-93b6-4508-960e-d02af372e220@84.75.64.102:443?security=reality&sni=4d4f0et.ee5.safetunn.shop&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&type=tcp&packetEncoding=xudp&encryption=none#🇺🇸 United States | VERIZON 2
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.5.134:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#🇺🇸 United States | CF 6
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.66.177:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#🇺🇸 United States | CF 7
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.150.28:8080?security=none&fp=&type=ws&path=/&host=free.nadun.store&packetEncoding=xudp&encryption=none#🇺🇸 United States | CF 8

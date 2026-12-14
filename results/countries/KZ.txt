@@ -3,4 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#🇰🇿 Kazakhstan | Fiber Grid 1
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&type=tcp&headerType=none#🇰🇿 Kazakhstan | Fiber Grid 1
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#🇰🇿 Kazakhstan | Fiber Grid 2
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&allowInsecure=0&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | Fiber Grid 3
