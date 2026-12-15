@@ -3,6 +3,14 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&type=tcp&headerType=none#🇰🇿 Kazakhstan | Fiber Grid 1
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#🇰🇿 Kazakhstan | Fiber Grid 2
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome&allowInsecure=0&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | Fiber Grid 3
+vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@31.43.179.0:443?fp=firefox&host=worker2.peramip455.workers.dev&path=%2F6q9UJmS2CckAEFb1&security=tls&sni=worker2.peramip455.workers.dev&type=ws#🇰🇿 Kazakhstan | "Betting company PM Bet" LLC 1
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 1
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#🇰🇿 Kazakhstan | Fiber Grid 2
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.238:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#🇰🇿 Kazakhstan | Fiber Grid 3
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=firefox&encryption=none&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 4
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 5
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#🇰🇿 Kazakhstan | Fiber Grid 6
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.221:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#🇰🇿 Kazakhstan | Fiber Grid 7
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#🇰🇿 Kazakhstan | Fiber Grid 8
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.234:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=firefox#🇰🇿 Kazakhstan | Fiber Grid 9
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#🇰🇿 Kazakhstan | Fiber Grid 10
