@@ -3,19 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://Fluffy_VPN-IrUwcGXw@138.16.160.132:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ya.ru&fp=chrome&pbk=lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY&type=tcp&headerType=none#🇷🇺 Russia | Hosting technology LTD 1
-vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ya.ru&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI&type=tcp&headerType=none&fp=chrome#🇷🇺 Russia | Hosting technology LTD 2
-vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&insecure=1&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=edge#🇷🇺 Russia | TimeWeb 1
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@161.104.106.131:443?security=tls&sni=brookhaven.moltex.click&alpn=h2&fp=firefox&type=grpc&serviceName=glush.wifi.v1&encryption=none#🇷🇺 Russia | VK Cloud Solutions 1
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@5.129.253.99:443?encryption=none&security=tls&sni=rookery.moltex.click&fp=firefox&type=grpc&serviceName=glush.de3.v1#🇷🇺 Russia | TimeWeb 2
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=edge#🇷🇺 Russia | VK Cloud Solutions 2
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@vellum.filnex.baby:443?encryption=none&type=grpc&security=tls&sni=rookery.moltex.click&fp=firefox&alpn=h2&serviceName=glush.de3.v1#🇷🇺 Russia | TimeWeb 3
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@lagoon.gerqix.online:443?type=ws&security=tls&sni=lagoon.gerqix.online&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde5%2Fstream&host=lagoon.gerqix.online#🇷🇺 Russia | TimeWeb 4
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@72.56.238.135:443?security=tls&sni=lagoon.gerqix.online&alpn=http%2F1.1&fp=firefox&type=ws&host=lagoon.gerqix.online&path=%2Fapi%2Fde5%2Fstream#🇷🇺 Russia | TimeWeb 5
-vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?security=reality&sni=aws.amazon.com&fp=firefox&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&packetEncoding=xudp#🇷🇺 Russia | Hostes 1
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@spindle.filnex.baby:443?type=ws&security=tls&sni=elderglade.elvano.website&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde5%2Fstream&host=spindle.filnex.baby#🇷🇺 Russia | TimeWeb 6
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@sienna.merlano.monster:443?type=ws&security=tls&sni=sienna.merlano.monster&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde4%2Fstream&host=sienna.merlano.monster#🇷🇺 Russia | TimeWeb 7
-vless://6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d@sundial.filnex.baby:443?encryption=none&type=ws&security=tls&sni=silverfen.elvano.website&fp=firefox&alpn=http/1.1&path=/api/de4/stream#🇷🇺 Russia | TimeWeb 8
-vless://Fluffy_VPN-Oth8rOq3@104.171.135.229:443?security=reality&encryption=none&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=absolute-disaster.org#🇷🇺 Russia | TimeWeb 9
-vless://86b61e5b-fc55-45cc-841f-3fc63797e0e7@188.225.32.168:443?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=HWrccq4xfZNnkdwL3C1aIh_zBxa2gT7IrfcNaqZZBRo&security=reality&sid=aa87508adcd5eff5&sni=it.waterof.shop&type=raw#🇷🇺 Russia | TimeWeb 10
-vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&fp=firefox&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2#🇷🇺 Russia | JSC IOT 1
+trojan://4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#🇷🇺 Russia | VK Cloud Solutions 1
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?security=tls&sni=smallyak.com&alpn=http%2F1.1&type=ws&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents#🇷🇺 Russia | VK Cloud Solutions 2
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#🇷🇺 Russia | VK Cloud Solutions 3
+vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?flow=xtls-rprx-vision&security=tls&sni=figuno.karzino-connected.com&type=tcp#🇷🇺 Russia | Contel OOO 1
