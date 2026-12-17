@@ -3,6 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.10:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#🇪🇪 Estonia | Stencloud LLC 1
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.7:52014?flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#🇪🇪 Estonia | GSL Networks Pty LTD 1
-vless://f4e6c89d-42e8-4a96-9a29-99645f97f755@178.130.46.77:443?flow=xtls-rprx-vision&security=reality&sni=www.netlify.com&fp=firefox&pbk=3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do&sid=a0965d38b04e#🇪🇪 Estonia | Global Connectivity Solution... 1
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.7:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇪🇪 Estonia | GSL Networks Pty LTD 1
+vless://cd4d6821-8096-4f63-b853-9e587d72dadc@79.182.72.185:443?security=reality&fp=firefox&pbk=M5EtxzswJ_NdHNMBs2wqpZOlkSMQ5UiEj4yIzHgLfWU&sid=714d0097f01d1fed&sni=cf2d43t.de1.safetunn.shop#🇪🇪 Estonia | H1cloud LTD 1
