@@ -1,6 +1,7 @@
 #profile-update-interval: 3
-#profile-title: encode:Qm9iaVZQTiDwn4ez8J+HsSBOZXRoZXJsYW5kcw==
+#profile-title: encode:Qm9iaVZQTiDwn4ez8J+HsSBUaGUgTmV0aGVybGFuZHM=
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@167.17.70.66:443?path=%2F700gvl-us-free&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#🇳🇱 Netherlands | GTHost 1
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?encryption=none&fp=random&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc#🇳🇱 The Netherlands | SDN-VIDEO 1
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@48.103.230.79:443?encryption=none&fp=&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#🇳🇱 The Netherlands | Paul Sagov 1
