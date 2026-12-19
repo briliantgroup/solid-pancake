@@ -3,5 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.233.23:8506?flow=xtls-rprx-vision&security=tls&sni=loravu.karzino-connected.com&type=tcp#🇷🇺 Russia | Izitell Cloud - FZCO 1
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&fp=ios#🇷🇺 Russia | Cloud.ru 1
+vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.wildberries.ru&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&fp=firefox#🇷🇺 Russia | JSC Datacenter 1
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http/1.1&encryption=none&fp=ios&host=smallyak.com&path=/api/v2/events&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | VK Cloud Solutions 1
+vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?security=reality&sni=aws.amazon.com&fp=firefox&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&packetEncoding=xudp#🇷🇺 Russia | Hostes 1
