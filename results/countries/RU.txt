@@ -3,5 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vision&security=reality&sni=city-notes.ru&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=ios#🇷🇺 Russia | Selectel 1
-vless://110bbb92-bdb1-4970-8989-7b2c6e5a1762@159.194.229.179:443?flow=xtls-rprx-vision&fp=firefox&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&security=reality&sid=00000000&sni=static.rutube.ru&type=tcp#🇷🇺 Russia | Beget LLC 1
+vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#🇷🇺 Russia | Selectel 1
+vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.233.23:8506?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=loravu.karzino-connected.com&type=tcp#🇷🇺 Russia | Izitell Cloud - FZCO 1
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.85.105:3746?security=reality&encryption=none&pbk=tEU95hN5fvUkDEsKftRWPLfPzK7S-czcVCop4rXcEV8&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=e2.vertexcdn.top&sid=ac41111075a551c2#🇷🇺 Russia | Hosting technology LTD 1
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=android#🇷🇺 Russia | VK Cloud Solutions 1
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=qq#🇷🇺 Russia | VK Cloud Solutions 2
+vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?&security=reality&flow=xtls-rprx-vision&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568&fp=chrome&sni=www.wildberries.ru&type=tcp&headerType=none&path=%2F#🇷🇺 Russia | JSC IOT 1
+vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#🇷🇺 Russia | JSC Datacenter 1
