@@ -3,9 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#🇷🇺 Russia | Selectel 1
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?flow=xtls-rprx-vision&security=tls&sni=figuno.karzino-connected.com&type=tcp#🇷🇺 Russia | Contel OOO 1
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=safari#🇷🇺 Russia | VK Cloud Solutions 1
-vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=firefox&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913#🇷🇺 Russia | JSC Datacenter 1
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.233.23:8506?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=loravu.karzino-connected.com&type=tcp#🇷🇺 Russia | Izitell Cloud - FZCO 1
-vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&type=tcp&fp=edge#🇷🇺 Russia | JSC IOT 1
+vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.wildberries.ru&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&fp=firefox#🇷🇺 Russia | JSC Datacenter 1
