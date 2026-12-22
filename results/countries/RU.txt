@@ -3,6 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@72.56.38.83:443?&security=reality&flow=xtls-rprx-vision&pbk=ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8&fp=chrome&sni=absolute-disaster.org&type=tcp&headerType=none&host=absolute-disaster.org&path=%2F#🇷🇺 Russia | TimeWeb 1
-vless://24956f30-28e2-4f66-8969-0dbfe2a3db6d@95.129.236.212:443?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Fapi%2Fv4%2Fmedia%2Fsession&security=tls&sni=watch.vr.nehtar.ru&type=ws#🇷🇺 Russia | Ddos-guard LTD 1
-vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?security=tls&sni=cdn.dobrotogether.fun&alpn=http/1.1&fp=chrome&type=ws&path=/session-ws&host=cdn.dobrotogether.fun&packetEncoding=xudp&encryption=none#🇷🇺 Russia | Ddos-guard LTD 2
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@200.165.230.156:443?security=reality&flow=xtls-rprx-vision&pbk=aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q&sid=4fa44664f6a566d3&fp=chrome&sni=nordway.superbuba.top&type=tcp&headerType=none&host=nordway.superbuba.top&path=/#🇷🇺 Russia | TimeWeb 1
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@83.141.95.186:2096?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.tretyakovgallery.ru&pbk=5RwC7HbgNOHdpe3n8T817LvEBKVfe0uOJ9xRkZBG9Gw&sid=4565f20886bc1c73&fp=qq#🇷🇺 Russia | NetCrafters OU 1
