@@ -3,6 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=ios&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#🇷🇺 Russia | Selectel 1
-vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?security=tls&sni=cdn.dobrotogether.fun&alpn=http/1.1&fp=chrome&type=ws&path=/session-ws&host=cdn.dobrotogether.fun&packetEncoding=xudp&encryption=none#🇷🇺 Russia | Ddos-guard LTD 1
-vless://de31cdec-e392-4e93-a174-c505666a587a@168.113.255.225:2443?security=reality&sni=ru-cdn.cdn-ozon.icu&pbk=3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8&sid=ab90218fde328913&type=grpc&serviceName=grpc-service&fp=edge&allowInsecure=0#🇷🇺 Russia | Cloud.ru 1
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:8443?security=reality&type=tcp&packetEncoding=xudp&sni=dzen.ru&fp=chrome&flow=xtls-rprx-vision&sid=4341d6b057e99954&pbk=nCJFRlIrId9N0S4RY5ju3gXPdX1CZTvJ72IfvGpzZiY&encryption=none&allowInsecure=0#🇷🇺 Russia | Hosting technology LTD 1
+vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?&security=reality&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&fp=firefox&sni=aws.amazon.com&type=tcp&headerType=none&host=aws.amazon.com&path=%2F#🇷🇺 Russia | Hostes 1
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@194.135.23.156:3746?type=raw&security=reality&flow=xtls-rprx-vision&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&sni=e4.vertexcdn.top&fp=edge#🇷🇺 Russia | Hosting technology LTD 2
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ok.ru&pbk=llRFNbZTv4poAlMhADmjF0I8FbY2_fHAZpfvAL5t1QU&sid=389af57d691b338b&fp=firefox&type=tcp#🇷🇺 Russia | Hosting technology LTD 3
+vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.wildberries.ru&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&fp=firefox#🇷🇺 Russia | JSC Datacenter 1
+vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?security=reality&type=tcp&packetEncoding=xudp&sni=ya.ru&fp=chrome&flow=xtls-rprx-vision&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI#🇷🇺 Russia | Hosting technology LTD 4
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@w1.marrowby.pics:50475?type=grpc&security=reality&serviceName=3ed14bc3ade6&sni=29d511g.nl22.marrowby.pics&fp=firefox&pbk=A97AwdV4DbQ9k-R7BnQHr2dqfMfHUJX2Tot_ka0J4yM&sid=bd4132f278ebe5e1&spx=%2F&encryption=none#🇷🇺 Russia | Selectel 1
