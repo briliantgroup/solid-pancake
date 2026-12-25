@@ -3,8 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#🇷🇺 Russia | Selectel 1
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?type=tcp&security=reality&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop#🇷🇺 Russia | Aeza 1
-vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.lenovo.com&fp=firefox&security=reality&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&sid=0c203e78519eb899&allowInsecure=0#🇷🇺 Russia | JSC Datacenter 1
-vless://3f65c8c2-43e1-4552-89f1-912fa683ad41@188.120.225.85:41448?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.booking.com&pbk=EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I&sid=09f696119a54ea3c&fp=qq&type=tcp#🇷🇺 Russia | JSC IOT 1
-vless://69d4ab17-6127-4dd2-a5da-b583f29c1993@201.24.113.15:7443?security=tls&sni=rockdash113.argonaft2.online&type=ws&host=rockdash113.argonaft2.online&path=%2Fapi&encryption=none#🇷🇺 Russia | TimeWeb 1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@31.77.143.194:41697#🇷🇺 Russia | SERV.HOST GROUP LTD 1
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#🇷🇺 Russia | Aeza 1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@rucr.zanity.net:41697#🇷🇺 Russia | SERV.HOST GROUP LTD 2
+vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=%2Fv1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 1
+vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=%2Fv1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 2
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇷🇺 Russia | VK Cloud Solutions 1
+vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=firefox&type=tcp#🇷🇺 Russia | JSC IOT 1
