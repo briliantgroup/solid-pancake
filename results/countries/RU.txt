@@ -4,9 +4,16 @@
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@31.77.143.194:41697#🇷🇺 Russia | SERV.HOST GROUP LTD 1
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#🇷🇺 Russia | Aeza 1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@rucr.zanity.net:41697#🇷🇺 Russia | SERV.HOST GROUP LTD 2
 vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=%2Fv1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 1
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=%2Fv1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 2
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?type=tcp&security=reality&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop#🇷🇺 Russia | Aeza 1
+vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#🇷🇺 Russia | JSC Datacenter 1
+vless://4b0f681b-16c7-449e-a9f3-e2fda6690633@45.92.161.22:2053?security=reality&sni=addons.mozilla.org&fp=firefox&pbk=ubx6jQMHBeLwEtWjyhliptI9tXMGppiYE2yKO0QqIwo&sid=4761ff99&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇷🇺 Russia | NetCrafters OU 1
+vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?&security=reality&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&fp=firefox&sni=aws.amazon.com&type=tcp&headerType=none&host=aws.amazon.com&path=%2F#🇷🇺 Russia | Hostes 1
 vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇷🇺 Russia | VK Cloud Solutions 1
-vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=firefox&type=tcp#🇷🇺 Russia | JSC IOT 1
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443?type=tcp&security=reality&sni=dzen.ru&fp=chrome&flow=xtls-rprx-vision&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&encryption=none#🇷🇺 Russia | Hosting technology LTD 1
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@194.135.23.156:3746?type=raw&security=reality&flow=xtls-rprx-vision&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&sni=e4.vertexcdn.top&fp=edge&encryption=none#🇷🇺 Russia | Hosting technology LTD 2
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ&sid=be6f7f3b9e3a816c&sni=spbu.ru&encryption=none&type=tcp#🇷🇺 Russia | Hosting technology LTD 3
+vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.wildberries.ru&fp=chrome&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397#🇷🇺 Russia | JSC Datacenter 2
+vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw#🇷🇺 Russia | WELLSERVER 1
+vless://e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e@141.98.189.242:443?security=reality&encryption=none&sni=usa28.tcpnet.fun&fp=firefox&pbk=Gnw_P9g5I5CB_B1lyNla2n3DY3RzIz826DSWIK_bkDw&sid=d9a5ad41&type=grpc&serviceName=grpc#🇷🇺 Russia | UFO Hosting LLC 1
