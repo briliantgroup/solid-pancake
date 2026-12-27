@@ -3,5 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.86.48.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸 United States | Lite Info LLC 55
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.62.69:19999#🇺🇸 United States | GTHost 128
+vless://369686d3-3758-42e6-af32-36fcc2f425dc@8.6.112.0:443?&security=tls&fp=chrome&sni=worker3.laneje8316.workers.dev&type=ws&headerType=none&host=worker3.laneje8316.workers.dev&path=%2F#🇩🇪 Germany | Cloudwebmanage EU FR 2
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.63:19999#🇺🇸 United States | GTHost 460
