@@ -3,6 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@109.66.98.241:443?security=reality&sni=09637fg.de31.lindqvist.icu&fp=firefox&pbk=jFoWXDHauJSQTLobEkhRrE5wzeM_W7xEHDdMyCG0nnU&sid=4b3401620f5a3ce6&type=grpc&serviceName=3be7160bb740&mode=gun&packetEncoding=xudp#🇮🇱 Israel | NET 1
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.207:443?flow=xtls-rprx-vision&security=reality&sni=c739cet.pl6.hopnode.icu&fp=random&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59#🇮🇱 Israel | NET 2
-vless://d667b167-9fb1-46b9-a1fc-0893028bc8da@109.66.98.170:443?security=reality&sni=6bab49t.pl4.fernpath.top&fp=firefox&pbk=pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8&sid=3fa7061ba75a8305&encryption=none&type=tcp#🇮🇱 Israel | NET 3
+vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.32:443?security=reality&sni=da1c91t.es2.hopnode.icu&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇮🇱 Israel | NET 1
