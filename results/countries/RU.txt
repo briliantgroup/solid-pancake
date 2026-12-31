@@ -4,15 +4,10 @@
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999#🇷🇺 Russia | GTHost 1
-vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNkXHVkZDI1Sm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOXHVkODNkXHVkZmUzIiwgImFkZCI6ICIxMzYuMTc2LjEyNC44IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==#🇷🇺 Russia | GTHost 2
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇷🇺 Russia | GTHost 3
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#🇷🇺 Russia | Selectel 1
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?encryption=none&host=live.ok.ru&path=/v1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 1
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=/v1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 2
+vmess://eyJ2IjoiMiIsInBzIjoiW09wZW5SYXldIPCfh7rwn4e4VVMtMjIxMyIsImFkZCI6IjEzNi4xNzYuMTI0LjgiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJ4bWZobHB5LmNvbSIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImFscG4iOiIiLCJmcCI6IiJ9#🇷🇺 Russia | GTHost 2
+vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#🇷🇺 Russia | Selectel 1
 vless://70dbe40d-1974-49ab-a293-cf6063298321@94.228.173.228:443?encryption=none&type=tcp&security=reality&sni=90ac46t.msk1.safetunn.shop&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&fp=firefox#🇷🇺 Russia | Aeza 1
-vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=/v1&security=none&type=ws#🇷🇺 Russia | xorek.cloud GROUP Ltd 3
-vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@72.56.38.83:443?security=reality&encryption=none&pbk=ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=absolute-disaster.org#🇷🇺 Russia | TimeWeb 1
-vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?security=tls&sni=cdn.playremote.stream&fp=chrome&type=ws&path=/session-ws&host=cdn.playremote.stream&packetEncoding=xudp&encryption=none#🇷🇺 Russia | Ddos-guard LTD 1
-vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?allowInsecure=0&alpn=http/1.1&fp=chrome&host=cdn.dobrotogether.fun&path=/session-ws&security=tls&sni=cdn.dobrotogether.fun&type=ws#🇷🇺 Russia | Ddos-guard LTD 2
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@178.20.46.61:2053?security=reality&type=tcp&packetEncoding=none&sni=spbu.ru&fp=qq&flow=xtls-rprx-vision&sid=be6f7f3b9e3a816c&pbk=e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ#🇷🇺 Russia | Hosting technology LTD 1
+vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#🇷🇺 Russia | VK Cloud Solutions 1
+vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?fp=chrome&pbk=oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs&security=reality&sid=11fabcaec9235f38&sni=make-academy.ru&type=tcp#🇷🇺 Russia | POWER-SERVERS-ROLE-ORG 1
+vless://06285b43-b428-4512-9e49-715154406d4a@anycast-download.msemse.ru:9443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3&sni=anycast-download.msemse.ru&encryption=none&type=tcp#🇷🇺 Russia | TimeWeb 1
 vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&fp=firefox&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&type=tcp&headerType=none#🇷🇺 Russia | JSC IOT 1
