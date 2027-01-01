@@ -1,0 +1,7 @@
+#profile-update-interval: 3
+#profile-title: encode:Qm9iaVZQTiDwn4eo8J+HtyBDb3N0YSBSaWNh
+#subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
+#support-url: https://github.com/
+#profile-web-page-url: https://github.com/
+vless://af51de90-852d-4eb6-a0c3-9ecca170385e@190.93.247.242:443?security=tls&type=ws&path=%2F&host=wallweb-av6.pages.dev&packetEncoding=xudp&sni=wallweb-av6.pages.dev&fp=chrome#🇨🇷 Costa Rica | CF 1
+vless://9983627b-bb13-483d-b789-05024496a239@190.93.244.215:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#🇨🇷 Costa Rica | CF 2
