@@ -3,4 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1893456000
 #support-url: https://github.com/
 #profile-web-page-url: https://github.com/
-vless://cefdbe02-105f-4b6c-89ec-dffae73de9a6@185.126.66.96:24450?security=tls&sni=84-38-184-32.sslip.io&alpn=http/1.1&type=ws&host=84-38-184-32.sslip.io&path=/region-2#🇱🇻 Latvia | NEXTTRANSLATE 1
+vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=chrome&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇱🇻 Latvia | CGI GLOBAL LIMITED 1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@87.82.206.18:19999#🇱🇻 Latvia | GTT 1
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.206.7:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇱🇻 Latvia | GTT 2
